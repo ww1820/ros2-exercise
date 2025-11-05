@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<!-- 文件格式化版本 -->
+<package format="3"> 
+  <!-- 包名称 -->
+  <name>pkg01_helloworld_cpp</name>
+  <!-- 包版本 -->
+  <version>0.0.0</version>
+  <!-- 描述信息 -->
+  <description>TODO: Package description</description>
+  <!-- 维护者 -->
+  <maintainer email="wwu@todo.todo">wwu</maintainer>
+  <!-- licence 信息 -->
+  <license>TODO: License declaration</license>
+
+  <!-- 编译工具依赖 -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  
+  <!-- 编译依赖包 -->
+  <depend>rclcpp</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
